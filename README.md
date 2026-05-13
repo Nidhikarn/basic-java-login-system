@@ -1,2 +1,3 @@
-# basic-java-login-system
-Basic Login Authentication System using Java and MySQL
+# Login Authentication System
+
+Simple Java + MySQL login authentication project using JDBC.
